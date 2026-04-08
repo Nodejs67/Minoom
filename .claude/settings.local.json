@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(gh repo:*)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(curl -s \"https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/.claude/skills/ui-ux-pro-max/SKILL.md\")",
+      "Bash(wc -l \"C:/Users/Pongo/.claude/commands/\"*.md)",
+      "WebSearch",
+      "WebFetch(domain:mcp.harishgarg.com)"
+    ]
+  }
+}
